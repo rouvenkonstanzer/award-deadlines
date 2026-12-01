@@ -55,9 +55,9 @@ add("Clio Awards", "3. Deadline", "2027-01-15", url=CLIO, note="23:59 Uhr EST.")
 add("Clio Awards", "Finale Deadline", "2027-02-19", url=CLIO, note="23:59 Uhr EST. Physische Einsendungen müssen bis dahin im Clio-Büro sein. Show im Mai 2027 in New York.")
 
 RD = "https://www.red-dot.org/bcd/participate"
-add("Red Dot Brands & Communication", "Early-Bird-Ende 2027", "2027-02-12", ok=False, url=RD, note="Geschätzt nach dem Vorjahr (Early Bird 26. Januar bis 13. Februar 2026).")
-add("Red Dot Brands & Communication", "Ende reguläre Phase 2027", "2027-04-23", ok=False, url=RD, note="Geschätzt nach dem Vorjahr (regulär bis 24. April 2026).")
-add("Red Dot Brands & Communication", "Ende Latecomer 2027", "2027-05-07", ok=False, url=RD, note="Geschätzt nach dem Vorjahr (Latecomer bis 8. Mai 2026).")
+add("Red Dot Brands & Communication", "Early-Bird-Ende 2027", "2027-02-19", ok=True, url="https://www.red-dot.org/bcd/dates-fees", note="Offizieller Zeitplan: Early Bird 25. Januar bis 19. Februar 2027.")
+add("Red Dot Brands & Communication", "Ende reguläre Phase 2027", "2027-04-23", ok=True, url="https://www.red-dot.org/bcd/dates-fees", note="Offizieller Zeitplan: regulär 20. Februar bis 23. April 2027.")
+add("Red Dot Brands & Communication", "Ende Latecomer 2027", "2027-05-14", ok=True, url="https://www.red-dot.org/bcd/dates-fees", note="Offizieller Zeitplan: Latecomer 24. April bis 14. Mai 2027.")
 
 IF = "https://www.dezeen.com/competitions/if-design-award-2027/"
 add("iF Design Award", "Gewinner 2027", "2027-02-24", kind="event", url=IF, note="Finale Jury vom 16. bis 18. Februar 2027.")

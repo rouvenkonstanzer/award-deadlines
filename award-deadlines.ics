@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:cannes-lions-einreichstart-2027-01-14@award-deadlines.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Cannes Lions · Einreichstart
@@ -25,7 +25,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cannes-lions-preisstufe-1-endet-2027-03-04@award-deadlines.rouvenkonsta
  nzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Cannes Lions · Preisstufe 1 endet
@@ -49,7 +49,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cannes-lions-preisstufe-2-endet-2027-03-18@award-deadlines.rouvenkonsta
  nzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Cannes Lions · Preisstufe 2 endet
@@ -73,7 +73,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cannes-lions-preisstufe-3-endet-2027-04-01@award-deadlines.rouvenkonsta
  nzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Cannes Lions · Preisstufe 3 endet
@@ -97,7 +97,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cannes-lions-finale-deadline-2027-04-08@award-deadlines.rouvenkonstanze
  r
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Cannes Lions · Finale Deadline
@@ -120,7 +120,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cannes-lions-festival-2027-06-21@award-deadlines.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270626
 SUMMARY:Cannes Lions · Festival
@@ -133,7 +133,7 @@ URL:https://www.canneslions.com/awards/awards-support/dates-and-fees
 END:VEVENT
 BEGIN:VEVENT
 UID:d-ad-frist-30-rabatt-2026-12-16@award-deadlines.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:D&AD · Frist 30 % Rabatt
@@ -157,7 +157,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d-ad-frist-20-rabatt-2027-02-17@award-deadlines.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:D&AD · Frist 20 % Rabatt
@@ -180,7 +180,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d-ad-frist-10-rabatt-2027-03-17@award-deadlines.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:D&AD · Frist 10 % Rabatt
@@ -203,7 +203,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d-ad-finale-deadline-2027-04-14@award-deadlines.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:D&AD · Finale Deadline
@@ -226,7 +226,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d-ad-shortlist-2027-05-26@award-deadlines.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:D&AD · Shortlist
@@ -238,7 +238,7 @@ URL:https://www.dandad.org/awards/d-ad-awards
 END:VEVENT
 BEGIN:VEVENT
 UID:d-ad-verleihung-2027-06-28@award-deadlines.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:D&AD · Verleihung
@@ -252,7 +252,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:the-one-show-advance-deadline-2026-12-11@award-deadlines.rouvenkonstanz
  er
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:The One Show · Advance Deadline
@@ -275,7 +275,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:the-one-show-early-deadline-2027-01-22@award-deadlines.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:The One Show · Early Deadline
@@ -298,7 +298,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:the-one-show-standard-deadline-2027-02-12@award-deadlines.rouvenkonstan
  zer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:The One Show · Standard Deadline
@@ -320,7 +320,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:the-one-show-final-deadline-2027-03-05@award-deadlines.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:The One Show · Final Deadline
@@ -343,7 +343,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:the-one-show-creative-week-new-york-2027-05-10@award-deadlines.rouvenko
  nstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270515
 SUMMARY:≈ The One Show · Creative Week New York (geschätzt)
@@ -358,7 +358,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:adc-deutschland-early-bird-10-rabatt-2026-11-26@award-deadlines.rouvenk
  onstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:ADC Deutschland · Early Bird (10 % Rabatt)
@@ -383,7 +383,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:adc-deutschland-teilnahmeschluss-arbeiten-2026-2027-02-18@award-deadlin
  es.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:ADC Deutschland · Teilnahmeschluss Arbeiten 2026
@@ -407,7 +407,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:adc-deutschland-late-fee-arbeiten-2026-schluss-arbeiten-2027-2027-03-04
  @award-deadlines.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:ADC Deutschland · Late Fee Arbeiten 2026 / Schluss Arbeiten 2027
@@ -434,7 +434,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:adc-deutschland-late-fee-arbeiten-2027-2027-03-18@award-deadlines.rouve
  nkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:ADC Deutschland · Late Fee Arbeiten 2027
@@ -458,7 +458,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:adc-deutschland-adc-festival-hamburg-2027-06-09@award-deadlines.rouvenk
  onstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270611
 SUMMARY:≈ ADC Deutschland · ADC Festival Hamburg (geschätzt)
@@ -471,7 +471,7 @@ URL:https://www.adc.de
 END:VEVENT
 BEGIN:VEVENT
 UID:adc-europe-gala-barcelona-2026-11-20@award-deadlines.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:ADC Europe · Gala Barcelona
@@ -484,7 +484,7 @@ URL:https://adceurope.awardhub.org/dates/
 END:VEVENT
 BEGIN:VEVENT
 UID:adc-europe-deadline-2027-2027-09-24@award-deadlines.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270925
 SUMMARY:≈ ADC Europe · Deadline 2027 (geschätzt)
@@ -509,7 +509,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eurobest-finale-deadline-2027-2027-10-14@award-deadlines.rouvenkonstanz
  er
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20271014
 DTEND;VALUE=DATE:20271015
 SUMMARY:≈ Eurobest · Finale Deadline 2027 (geschätzt)
@@ -534,7 +534,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:epica-shortlist-2026-2026-11-25@award-deadlines.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Epica · Shortlist 2026
@@ -546,7 +546,7 @@ URL:https://registration.epica-awards.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:epica-verleihung-2026-2026-12-15@award-deadlines.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Epica · Verleihung 2026
@@ -558,7 +558,7 @@ URL:https://registration.epica-awards.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:epica-early-bird-ende-2027-2027-09-01@award-deadlines.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:≈ Epica · Early-Bird-Ende 2027 (geschätzt)
@@ -581,7 +581,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:epica-finale-deadline-2027-2027-10-29@award-deadlines.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271030
 SUMMARY:≈ Epica · Finale Deadline 2027 (geschätzt)
@@ -604,7 +604,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:clio-awards-2-deadline-2026-12-11@award-deadlines.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Clio Awards · 2. Deadline
@@ -628,7 +628,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:clio-awards-3-deadline-2027-01-15@award-deadlines.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Clio Awards · 3. Deadline
@@ -650,7 +650,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:clio-awards-finale-deadline-2027-02-19@award-deadlines.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Clio Awards · Finale Deadline
@@ -673,19 +673,18 @@ DESCRIPTION:Clio Awards: Finale Deadline in 2 Tagen
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:red-dot-brands-communication-early-bird-ende-2027-2027-02-12@award-dead
+UID:red-dot-brands-communication-early-bird-ende-2027-2027-02-19@award-dead
  lines.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
-SUMMARY:≈ Red Dot Brands & Communication · Early-Bird-Ende 2027 (geschä
- tzt)
-DESCRIPTION:Status: GESCHÄTZT\, noch nicht offiziell. Bitte vor dem Einrei
- chen prüfen.\n\nGeschätzt nach dem Vorjahr (Early Bird 26. Januar bis 13
- . Februar 2026).\n\nQuelle: https://www.red-dot.org/bcd/participate
+DTSTAMP:20261201T081825Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Red Dot Brands & Communication · Early-Bird-Ende 2027
+DESCRIPTION:Status: bestätigt laut offizieller Quelle.\n\nOffizieller Zeit
+ plan: Early Bird 25. Januar bis 19. Februar 2027.\n\nQuelle: https://www.r
+ ed-dot.org/bcd/dates-fees
 TRANSP:TRANSPARENT
 CATEGORIES:Frist
-URL:https://www.red-dot.org/bcd/participate
+URL:https://www.red-dot.org/bcd/dates-fees
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
@@ -701,17 +700,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:red-dot-brands-communication-ende-regul-re-phase-2027-2027-04-23@award-
  deadlines.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
-SUMMARY:≈ Red Dot Brands & Communication · Ende reguläre Phase 2027 (ge
- schätzt)
-DESCRIPTION:Status: GESCHÄTZT\, noch nicht offiziell. Bitte vor dem Einrei
- chen prüfen.\n\nGeschätzt nach dem Vorjahr (regulär bis 24. April 2026)
- .\n\nQuelle: https://www.red-dot.org/bcd/participate
+SUMMARY:Red Dot Brands & Communication · Ende reguläre Phase 2027
+DESCRIPTION:Status: bestätigt laut offizieller Quelle.\n\nOffizieller Zeit
+ plan: regulär 20. Februar bis 23. April 2027.\n\nQuelle: https://www.red-
+ dot.org/bcd/dates-fees
 TRANSP:TRANSPARENT
 CATEGORIES:Frist
-URL:https://www.red-dot.org/bcd/participate
+URL:https://www.red-dot.org/bcd/dates-fees
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
@@ -726,19 +724,18 @@ DESCRIPTION:Red Dot Brands & Communication: Ende reguläre Phase 2027 in 2
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:red-dot-brands-communication-ende-latecomer-2027-2027-05-07@award-deadl
+UID:red-dot-brands-communication-ende-latecomer-2027-2027-05-14@award-deadl
  ines.rouvenkonstanzer
-DTSTAMP:20261107T101230Z
-DTSTART;VALUE=DATE:20270507
-DTEND;VALUE=DATE:20270508
-SUMMARY:≈ Red Dot Brands & Communication · Ende Latecomer 2027 (geschät
- zt)
-DESCRIPTION:Status: GESCHÄTZT\, noch nicht offiziell. Bitte vor dem Einrei
- chen prüfen.\n\nGeschätzt nach dem Vorjahr (Latecomer bis 8. Mai 2026).\
- n\nQuelle: https://www.red-dot.org/bcd/participate
+DTSTAMP:20261201T081825Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Red Dot Brands & Communication · Ende Latecomer 2027
+DESCRIPTION:Status: bestätigt laut offizieller Quelle.\n\nOffizieller Zeit
+ plan: Latecomer 24. April bis 14. Mai 2027.\n\nQuelle: https://www.red-dot
+ .org/bcd/dates-fees
 TRANSP:TRANSPARENT
 CATEGORIES:Frist
-URL:https://www.red-dot.org/bcd/participate
+URL:https://www.red-dot.org/bcd/dates-fees
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
@@ -753,7 +750,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:if-design-award-gewinner-2027-2027-02-24@award-deadlines.rouvenkonstanz
  er
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:iF Design Award · Gewinner 2027
@@ -767,7 +764,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:if-design-award-early-bird-ende-2028-2027-06-25@award-deadlines.rouvenk
  onstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270626
 SUMMARY:≈ iF Design Award · Early-Bird-Ende 2028 (geschätzt)
@@ -792,7 +789,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:if-design-award-regul-re-deadline-2028-2027-09-17@award-deadlines.rouve
  nkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270918
 SUMMARY:≈ iF Design Award · Reguläre Deadline 2028 (geschätzt)
@@ -816,7 +813,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:if-design-award-finale-deadline-2028-2027-11-03@award-deadlines.rouvenk
  onstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20271103
 DTEND;VALUE=DATE:20271104
 SUMMARY:≈ iF Design Award · Finale Deadline 2028 (geschätzt)
@@ -840,7 +837,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:german-design-award-award-show-2027-2027-01-29@award-deadlines.rouvenko
  nstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:German Design Award · Award Show 2027
@@ -855,7 +852,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:german-design-award-einreichschluss-2028-2027-09-10@award-deadlines.rou
  venkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270911
 SUMMARY:≈ German Design Award · Einreichschluss 2028 (geschätzt)
@@ -880,7 +877,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:annual-multimedia-einreichschluss-2028-2027-08-27@award-deadlines.rouve
  nkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270828
 SUMMARY:≈ Annual Multimedia · Einreichschluss 2028 (geschätzt)
@@ -905,7 +902,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:type-directors-club-tdc73-early-deadline-2027-01-22@award-deadlines.rou
  venkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Type Directors Club (TDC73) · Early Deadline
@@ -928,7 +925,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:type-directors-club-tdc73-standard-deadline-2027-02-12@award-deadlines.
  rouvenkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Type Directors Club (TDC73) · Standard Deadline
@@ -951,7 +948,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:type-directors-club-tdc73-final-deadline-2027-03-05@award-deadlines.rou
  venkonstanzer
-DTSTAMP:20261107T101230Z
+DTSTAMP:20261201T081825Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Type Directors Club (TDC73) · Final Deadline
