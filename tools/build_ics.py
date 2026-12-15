@@ -27,7 +27,7 @@ add("The One Show", "Advance Deadline", "2026-12-11", url=OS, note="Günstigste 
 add("The One Show", "Early Deadline", "2027-01-22", url=OS)
 add("The One Show", "Standard Deadline", "2027-02-12", url=OS)
 add("The One Show", "Final Deadline", "2027-03-05", url=OS, note="Danach nur noch mit Late Fee.")
-add("The One Show", "Creative Week New York", "2027-05-10", "2027-05-14", kind="event", ok=False, url="https://creativeweek.com", note="Geschätzt: 2025 und 2026 lag die Creative Week Mitte Mai, die Show am Freitag. Termin 2027 noch nicht bestätigt.")
+add("The One Show", "Creative Week New York", "2027-05-17", "2027-05-21", kind="event", ok=True, url="https://oneshow.org/dates/", note="Offizielle Seite: Creative Week, 17. bis 21. Mai 2027.")
 
 ADC = "https://www.adc.de/wettbewerb/adc-wettbewerb-2027/"
 add("ADC Deutschland", "Early Bird (10 % Rabatt)", "2026-11-26", url=ADC, note="Für Arbeiten aus 2026. Die Seite des ADC ist noch teils mit 2026 beschriftet, bitte vor dem Einreichen prüfen.")
